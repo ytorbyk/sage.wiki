@@ -1,10 +1,10 @@
-## Sage package
 **Sage** delivered as php phar archive. The project is built on PHP and requires v7.1.3 or higher. The phar archive is executed on system php located by path `/usr/bin/php`.
 
 After installation there will be created two folders in your home directory:
 - `~/.sage` is home folder of the application. There are stored configurations and internal scripts
 - `~/xSage` is public folder and will be used in development workflows 
 
+## Configuration
 The application does not require any configuration by default, but if you want to overwrite default settings you can put them into `~/.sage/config.php` file. 
 
 In order to get current settings run `sage env:config-dump` command, the settings will be saved in `~/xSage/config.php` file. 
