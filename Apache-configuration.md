@@ -15,8 +15,19 @@ Apache installation and its leveraging use next configuration section:
 ### Installation
 Installation can be triggered by `sage apache:install` command or as a step in `sage env:install` command.
 
-Apache installation consists from two steps:
+Apache installation actions:
 - install Brew formula `httpd` (see config settings `['apache']['formula']`)
 - adds `Include /Users/username/.sage/httpd.conf` line at the end of `/usr/local/etc/httpd/httpd.conf` file. This's the only change which is done in apache configs.
 
 Since the config include added at the end of apache config it can overwrite its settings. The include is generated from [template](https://github.com/ytorbyk/sage/blob/master/app/stubs/httpd.conf).
+
+### Uninstallation
+In order to uninstall apache run `sage apache:uninstall` command or `sage env:install` command then apache will be deleted with all other sage's environment.
+
+Apache uninstallation actions:
+- uninstall Brew formula `httpd` (see config settings `['apache']['formula']`)
+- delete `/Users/username/.sage/httpd.conf` config file
+- delete `/usr/local/etc/httpd` directory
+- delete localhost directory by `['apache']['localhost_path']` path
+
+By default Virtual Hosts (located in `/Users/username/.sage/apache-vhosts` directory see `['apache']['vhosts']` config) are not deleted. In order to delete it pass `--force` or `-f` flag to the uninstall commands.
