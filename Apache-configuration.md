@@ -35,7 +35,8 @@ By default Virtual Hosts (located in `/Users/username/.sage/apache-vhosts` direc
 
 
 ### Start, Stop and Restart
-**Sage** uses Brew `services` in order to start|stop|restart Apache.
+**Sage** uses Brew `services` in order to start|stop|restart Apache service.
+
 Available next commands:
 - `sage apache:start` alias for `sudo brew services start httpd`
 - `sage apache:stop` alias for `sudo brew services stop httpd`
