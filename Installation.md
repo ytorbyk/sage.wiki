@@ -60,7 +60,7 @@ In order to check your current system php version run next command: `/usr/bin/ph
 #### Workaround
 If your system php version is older than v7.1.3 you still can use **Sage**. Do next steps:
 - install php 7.1 manually via Brew: `brew install php@7.1`, skip the step if you already have it installed
-- rename downloaded **sage** phar archive (if you don't have it yet, see [Installation](https://github.com/ytorbyk/sage/wiki/Installation)) on **bin-sage**
+- rename downloaded **sage** phar archive on **bin-sage**
 - create txt file `~/bin/sage`
 - put the next text into the created file
 ```bash
