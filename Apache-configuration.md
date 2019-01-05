@@ -30,4 +30,4 @@ Apache uninstallation actions:
 - delete `/usr/local/etc/httpd` directory
 - delete localhost directory by `['apache']['localhost_path']` path
 
-By default Virtual Hosts (located in `/Users/username/.sage/apache-vhosts` directory see `['apache']['vhosts']` config) are not deleted. In order to delete it pass `--force` or `-f` flag to the uninstall commands.
+By default Virtual Hosts (located in `/Users/username/.sage/apache-vhosts` directory see `['apache']['vhosts']` config) are not deleted. In order to delete them pass `--force` or `-f` flag to the uninstall commands.
