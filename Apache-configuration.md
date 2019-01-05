@@ -21,6 +21,7 @@ Apache installation actions:
 
 Since the config include added at the end of apache config it can overwrite its settings. The include is generated from [template](https://github.com/ytorbyk/sage/blob/master/app/stubs/httpd.conf).
 
+
 ### Uninstallation
 In order to uninstall apache run `sage apache:uninstall` command or `sage env:install` command then apache will be deleted with all other sage's environment.
 
@@ -31,3 +32,13 @@ Apache uninstallation actions:
 - delete localhost directory by `['apache']['localhost_path']` path
 
 By default Virtual Hosts (located in `/Users/username/.sage/apache-vhosts` directory see `['apache']['vhosts']` config) are not deleted. In order to delete them pass `--force` or `-f` flag to the uninstall commands.
+
+
+### Start, Stop and Restart
+**Sage** uses Brew `services` in order to start|stop|restart Apache.
+Available next commands:
+- `sage apache:start` alias for `sudo brew services start httpd`
+- `sage apache:stop` alias for `sudo brew services stop httpd`
+- `sage apache:restart` it stops services if it's running and starts it
+
+It's possible to use Brew commands directly however be aware that Apache services should be run as root user (starts with `sudo`) 
