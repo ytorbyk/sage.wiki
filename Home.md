@@ -9,8 +9,9 @@ It can install, configure and work with:
 * ElasticSearch 5.6
 
 ## Guide
-
 * [Installation](https://github.com/ytorbyk/sage/wiki/Installation)
+  * [Known issue](https://github.com/ytorbyk/sage/wiki/Installation#known-issue)
+  * [Workaround](https://github.com/ytorbyk/sage/wiki/Installation#workaround)
 * [Sage configuration](https://github.com/ytorbyk/sage/wiki/Sage-configuration)
 * [Apache](https://github.com/ytorbyk/sage/wiki/Apache)
   * [Installation](https://github.com/ytorbyk/sage/wiki/Apache#installation)
