@@ -5,8 +5,11 @@ After installation there will be created two folders in your home directory:
 - `~/.sage` is home folder of the application. There are stored configurations and internal scripts
 - `~/xSage` is public folder and will be used in development workflows 
 
-The application does not require any configuration by default, but if you want to overwrite default settings you can put the into `~/.sage/config.php` file. 
-In order to get current settings run `sage env:config-dump` command, the settings will be saved in `~/xSage/config.php` file. Current application (v0.8.8) has next settings:
+The application does not require any configuration by default, but if you want to overwrite default settings you can put them into `~/.sage/config.php` file. 
+
+In order to get current settings run `sage env:config-dump` command, the settings will be saved in `~/xSage/config.php` file. 
+
+Current application (v0.8.8) has next settings:
 ```php
 <?php
 
