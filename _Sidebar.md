@@ -1,0 +1,6 @@
+* [Installation](https://github.com/ytorbyk/sage/wiki/Installation)
+* [Sage configuration](https://github.com/ytorbyk/sage/wiki/Sage-configuration)
+* [Apache](https://github.com/ytorbyk/sage/wiki/Apache)
+  * [Installation](https://github.com/ytorbyk/sage/wiki/Apache#installation)
+  * [Uninstallation](https://github.com/ytorbyk/sage/wiki/Apache#uninstallation)
+  * [Start, Stop and Restart](https://github.com/ytorbyk/sage/wiki/Apache#start-stop-and-restart)
