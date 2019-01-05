@@ -1,4 +1,4 @@
-Apache installation and leverage use next configuration section:
+Apache installation and its leveraging use next configuration section:
 ```
     'apache' => [
         'formula' => 'httpd',
