@@ -53,7 +53,7 @@ sage list
 
 
 #### Known issue
-If you are using older than macOS High Sierra OS version or you upgraded it from older version and you system php version is older than v7.1.3 you cannot execute the phar archive.
+If you are using older than macOS High Sierra OS version or you upgraded it from older version and your system php version is older than v7.1.3 you cannot execute the phar archive.
 
 In order to check your current system php version run next command: `/usr/bin/php -v`
 
