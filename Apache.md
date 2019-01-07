@@ -47,9 +47,9 @@ It's possible to use Brew commands directly however be aware that Apache service
 
 
 ### Virtual Host
-As you can see at the end of [Sage's Apache config](https://github.com/ytorbyk/sage/blob/master/app/stubs/httpd.conf) there are included all configs from VHOSTS_PATH directory. During Apache installation VHOSTS_PATH is replaced with `/Users/username/.sage/apache-vhosts` path (see  `['apache']['vhosts']` config). So in order to add new virtual host there is needed to create config for it and put it into the directory.
+As you can see at the end of [Sage's Apache config](https://github.com/ytorbyk/sage/blob/master/app/stubs/httpd.conf) there are included all configs from VHOSTS_PATH directory. During Apache installation VHOSTS_PATH is replaced with `/Users/username/.sage/apache-vhosts` path (see  `['apache']['vhosts']` config). So in order to add new virtual host there is needed to create config for it and put it into the directory. **Sage** creates the virtual host config by [http template](https://github.com/ytorbyk/sage/blob/master/app/stubs/httpd-vhost.conf) and [https template](https://github.com/ytorbyk/sage/blob/master/app/stubs/httpd-vhost-ssl.conf), by default it creates https certificate and marks it as trusted in system.
 
-**Sage** has to commands which can create apache virtual hosts:
+Commands which can create apache virtual hosts:
 - `sage apache:host` create apache virtual host
 - `sage site:link` run `sage apache:host` and `sage apache:restart` commands
 
