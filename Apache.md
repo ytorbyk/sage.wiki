@@ -24,7 +24,7 @@ Since the config include added at the end of apache config it can overwrite its 
 
 
 ### Uninstallation
-In order to uninstall apache run `sage apache:uninstall` command or `sage env:install` command then apache will be deleted with all other sage's environment.
+In order to uninstall Apache run `sage apache:uninstall` command or `sage env:uninstall` command then apache will be deleted with all other sage's environment.
 
 Apache uninstallation actions:
 - uninstall Brew formula `httpd` (see config settings `['apache']['formula']`)
