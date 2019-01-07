@@ -76,7 +76,7 @@ Both of the commands require `domain` which virtual host should be deleted and t
 # create Virtual Host http/https with site.test domain and Document root /path/to/my/site directory, and restart Apache
 sage site:link site.test -p /path/to/my/site
 
-# create Virtual Host http/https site.test with aliases site2.test and site3.test and restart Apache
+# create Virtual Host http/https site.test with aliases site2.test and site3.test, current directory as Document Root and restart Apache
 sage site:link site.test site2.test site3.test
 
 # delete Virtual Host for site.test domain and restart Apache
