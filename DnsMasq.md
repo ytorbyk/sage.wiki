@@ -2,7 +2,7 @@
 
 DnsMasq installation and its leveraging use next configuration section:
 ```php
-'dns' => [
+    'dns' => [
         'formula' => 'dnsmasq',
         'domains' => [
             'test'
