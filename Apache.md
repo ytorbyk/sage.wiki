@@ -70,4 +70,15 @@ Commands which can delete apache virtual hosts:
 - `sage apache:host-revoke` create apache virtual host
 - `sage site:unlink` run `sage apache:host-revoke` and `sage apache:restart` commands
 
-Both of the commands require `domain` which virtual host should be deleted and the command could be run from anywhere (not necessary from the root of virtual host) 
+Both of the commands require `domain` which virtual host should be deleted and the command could be run from anywhere (not necessary from the root of virtual host)
+
+```bash
+# create Virtual Host http/https with site.test domain and Document root /path/to/my/site directory, and restart Apache
+sage site:link site.test -p /path/to/my/site
+
+# create Virtual Host http/https site.test with aliases site2.test and site3.test and restart Apache
+sage site:link site.test site2.test site3.test
+
+# delete Virtual Host for site.test domain
+sage site:unlink site.test
+```
