@@ -23,3 +23,11 @@ It can install, configure and work with:
   * [Uninstallation](https://github.com/ytorbyk/sage/wiki/Apache#uninstallation)
   * [Start, Stop and Restart](https://github.com/ytorbyk/sage/wiki/Apache#start-stop-and-restart)
   * [Virtual Hosts](https://github.com/ytorbyk/sage/wiki/Apache#virtual-host)
+
+* [PHP](https://github.com/ytorbyk/sage/wiki/PHP)
+  * [Installation](https://github.com/ytorbyk/sage/wiki/PHP#installation)
+  * [Uninstallation](https://github.com/ytorbyk/sage/wiki/PHP#uninstallation)
+  * [Email catcher](https://github.com/ytorbyk/sage/wiki/PHP#email-catcher)
+  * [Switch versions](https://github.com/ytorbyk/sage/wiki/PHP#switch-versions)
+  * [xDebug toggle](https://github.com/ytorbyk/sage/wiki/PHP#xdebug-toggle)
+  * [ionCube toggle](https://github.com/ytorbyk/sage/wiki/PHP#ioncube-toggle)
