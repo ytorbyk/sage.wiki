@@ -10,10 +10,10 @@ It can install, configure and work with:
 * ElasticSearch 5.6
 
 ## Guide
+* [Configuration](https://github.com/ytorbyk/sage/wiki/Configuration)
 * [Installation](https://github.com/ytorbyk/sage/wiki/Installation)
   * [Known issue](https://github.com/ytorbyk/sage/wiki/Installation#known-issue)
   * [Workaround](https://github.com/ytorbyk/sage/wiki/Installation#workaround)
-* [Sage configuration](https://github.com/ytorbyk/sage/wiki/Sage-configuration)
 * [DnsMasq](https://github.com/ytorbyk/sage/wiki/DnsMasq)
   * [Installation](https://github.com/ytorbyk/sage/wiki/DnsMasq#installation)
   * [Uninstallation](https://github.com/ytorbyk/sage/wiki/DnsMasq#uninstallation)
