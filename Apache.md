@@ -65,4 +65,9 @@ Options:
     - if it starts with `/` then it's considered as full path
     - otherwise passed path will be considered as relative to current directory
 - `--not-secure` flag which prevent creating secure virtual host (https)
-    
+
+Commands which can delete apache virtual hosts:
+- `sage apache:host-revoke` create apache virtual host
+- `sage site:unlink` run `sage apache:host-revoke` and `sage apache:restart` commands
+
+Both of the commands require `domain` which virtual host should be deleted and the command could be run from anywhere (not necessary from the root of virtual host) 
