@@ -48,7 +48,9 @@ PHP uninstallation actions:
 - delete php and pear config directories (see `['php']['brew_etc_path']`, `['php']['brew_lib_path']` and `['php']['brew_pear_path']`)
 
 ### Email catcher
-**Sage** sets to `sendmail_path` config path to `/Users/username/.sage/smtp_catcher.php` script (see `['php']['smtp_catcher_path']`). The script catches emails sent by `mail` php function and saves them into `/Users/username/xSage/mail` directory as `*.eml` files so they could be open by Mail app.
+**Sage** sets to `sendmail_path` config path to `/Users/username/.sage/smtp_catcher.php` script (see `['php']['smtp_catcher_path']`). 
+
+The script catches emails sent by `mail` php function and saves them into `/Users/username/xSage/mail` directory as `*.eml` files so they could be open by Mail app.
 
 ### Switch versions
 **Sage** can unlink/link Brew's php formulas so you can have any php version you currently need.
