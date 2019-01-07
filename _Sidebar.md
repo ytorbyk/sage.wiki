@@ -1,3 +1,4 @@
+* [Home](https://github.com/ytorbyk/sage/wiki)
 * [Installation](https://github.com/ytorbyk/sage/wiki/Installation)
   * [Known issue](https://github.com/ytorbyk/sage/wiki/Installation#known-issue)
   * [Workaround](https://github.com/ytorbyk/sage/wiki/Installation#workaround)
@@ -6,3 +7,4 @@
   * [Installation](https://github.com/ytorbyk/sage/wiki/Apache#installation)
   * [Uninstallation](https://github.com/ytorbyk/sage/wiki/Apache#uninstallation)
   * [Start, Stop and Restart](https://github.com/ytorbyk/sage/wiki/Apache#start-stop-and-restart)
+  * [Virtual Hosts](https://github.com/ytorbyk/sage/wiki/Apache#virtual-host)
