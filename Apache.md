@@ -44,3 +44,25 @@ Available next commands:
 - `sage apache:restart` it stops services if it's running and starts it
 
 It's possible to use Brew commands directly however be aware that Apache services should be run as root user (starts with `sudo`) 
+
+
+### Virtual Host
+As you can see at the end of [Sage's Apache config](https://github.com/ytorbyk/sage/blob/master/app/stubs/httpd.conf) there are included all configs from VHOSTS_PATH directory. During Apache installation VHOSTS_PATH is replaced with `/Users/username/.sage/apache-vhosts` path (see  `['apache']['vhosts']` config). So in order to add new virtual host there is needed to create config for it and put it into the directory.
+
+**Sage** has to commands which can create apache virtual hosts:
+- `sage apache:host` create apache virtual host
+- `sage site:link` run `sage apache:host` and `sage apache:restart` commands
+
+Both of the commands has the same arguments and options.
+
+Arguments
+- `domain` domain which the virtual host should be created for
+- `aliases` [optional] space separated domains, domain-aliases which will be added to the virtual host
+
+Options:
+- `--path` or `-p` [optional] path to root of virtual host. 
+    - if it's not passed then current directory will be used
+    - if it starts with `/` then it's considered as full path
+    - otherwise passed path will be considered as relative to current directory
+- `--not-secure` flag which prevent creating secure virtual host (https)
+    
