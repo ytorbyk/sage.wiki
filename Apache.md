@@ -79,6 +79,6 @@ sage site:link site.test -p /path/to/my/site
 # create Virtual Host http/https site.test with aliases site2.test and site3.test and restart Apache
 sage site:link site.test site2.test site3.test
 
-# delete Virtual Host for site.test domain
+# delete Virtual Host for site.test domain and restart Apache
 sage site:unlink site.test
 ```
