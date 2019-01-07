@@ -1,4 +1,4 @@
-**[DnsMasq](https://en.wikipedia.org/wiki/Dnsmasq)** is used in order to proxies all requests on the *.test domain to point to sites installed on your local machine. While the `.test` domain can be changed on any other in config or added new one along with it, but It's it recommended to use `.test` since only for such domains Chrome & Firefox allow to use self-generated certificates for https.
+**[DnsMasq](https://en.wikipedia.org/wiki/Dnsmasq)** is used in order to proxy all requests on the *.test domain to point to sites installed on your local machine. While the `.test` domain can be changed on any other in config or added new one along with it, but It's it recommended to use `.test` since only for such domains Chrome & Firefox allow to use self-generated certificates for https.
 
 DnsMasq installation and its leveraging use next configuration section:
 ```php
