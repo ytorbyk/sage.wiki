@@ -18,6 +18,7 @@ Installation can be triggered by `sage apache:install` command or as a step in `
 Apache installation actions:
 - install Brew formula `httpd` (see config settings `['apache']['formula']`)
 - adds `Include /Users/username/.sage/httpd.conf` line at the end of `/usr/local/etc/httpd/httpd.conf` file. This's the only change which is done in apache configs.
+- create `localhost` virtual host with `/Users/username/xSage/localhost` directory (see `['apache']['localhost_path']` config)
 
 Since the config include added at the end of apache config it can overwrite its settings. The include is generated from [template](https://github.com/ytorbyk/sage/blob/master/app/stubs/httpd.conf).
 
