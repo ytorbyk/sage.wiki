@@ -77,7 +77,9 @@ In order to do it run command `sage php:xdebug [on|off]`.
 
 The command doesn't have required arguments, so when you run it **Sage** determines if `xDebug` enabled and you will be prompted to confirm opposite action or cancel the command.
 
-If you need to enable `xDebug` with `remote autostart` setting enable you can pass `--remote-autostart` or `-a` flag. 
+If you need to enable `xDebug` with `remote autostart` setting enable you can pass `--remote-autostart` or `-a` flag. Pay attention that:
+- if you already enable xDebug and need to add remote autostart settings you need to disable it first and enable with the flag
+- each time when you disable xDebug the flag is set to no
 
 After toggling `xDebug` **Sage** will restart Apache. However if you don't need it, you can pass `--skip` or `-s` flag.
 ```bash
