@@ -1,6 +1,7 @@
 1. Since Sage depends on Brew. Install or update [Homebrew](https://brew.sh/) to the latest version using brew update.
 ```bash
 # if not installed
+xcode-select --install
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 # add the next line into your ~/.bash_profile file (create if not exists)
