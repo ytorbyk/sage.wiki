@@ -35,3 +35,10 @@ It can install, configure and work with:
   * [Switch versions](https://github.com/ytorbyk/sage/wiki/PHP#switch-versions)
   * [xDebug toggle](https://github.com/ytorbyk/sage/wiki/PHP#xdebug-toggle)
   * [ionCube toggle](https://github.com/ytorbyk/sage/wiki/PHP#ioncube-toggle)
+* Mailhog
+* Memcached
+* MySQL
+* Redis
+* ElasticSearch
+* Kibana
+* RabbitMQ
